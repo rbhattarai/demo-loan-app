@@ -16,3 +16,5 @@
 {"ts":"2026-12-19T16:05:55Z","event":"phase","phase":"review","status":"started","note":""}
 {"ts":"2026-12-19T16:05:58Z","event":"phase","phase":"review","status":"done","note":""}
 {"ts":"2026-12-19T16:06:00Z","event":"phase","phase":"e2e","status":"skipped","note":"no Playwright setup (playwright plugin deferred); SCRUM-4 flow covered by unit/route tests + compose smoke at step 8"}
+{"ts":"2026-12-19T16:11:28Z","event":"phase","phase":"pr","status":"started","note":""}
+{"ts":"2026-12-19T16:14:38Z","event":"gate","gate":"gate2","status":"passed","by":"Rohan Bhattarai"}
