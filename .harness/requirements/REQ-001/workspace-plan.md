@@ -2,7 +2,7 @@
 req: REQ-001
 created: 2026-12-19
 updated: 2026-12-19
-integration: pending   # pending | passed | failed — see Integration notes for detail
+integration: passed   # pending | passed | failed — see Integration notes for detail
 ---
 
 # Workspace plan — REQ-001
@@ -16,3 +16,4 @@ the type is duplicated in each unit, not shared.
 ## Integration notes
 - No contract or data-shape change: the JSON on disk is unchanged. The integration check is both
   units' tsc and test suites, plus docker compose bringing up both apps and showing a Rejected loan on both dashboards.
+- 2026-12-19: integration passed. Both units: tsc, vitest, eslint and prettier (`--end-of-line auto`) are green. `docker compose up --build` ran on a scratch copy of data/. GET /index returned 200 on :4000 and :4001, and both show a `bg-danger` badge with `Rejected` for the existing rejected loan. The containers were stopped afterwards.
