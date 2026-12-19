@@ -10,3 +10,9 @@
 {"ts":"2026-12-19T15:52:13Z","event":"phase","phase":"refine","status":"started","note":""}
 {"ts":"2026-12-19T15:53:07Z","event":"bind","req":"REQ-001"}
 {"ts":"2026-12-19T16:01:12Z","event":"gate","gate":"gate1","status":"passed","by":"Rohan Bhattarai"}
+{"ts":"2026-12-19T16:04:52Z","event":"phase","phase":"story","status":"done","note":""}
+{"ts":"2026-12-19T16:04:54Z","event":"phase","phase":"implement","status":"started","note":""}
+{"ts":"2026-12-19T16:05:53Z","event":"phase","phase":"implement","status":"done","note":""}
+{"ts":"2026-12-19T16:05:55Z","event":"phase","phase":"review","status":"started","note":""}
+{"ts":"2026-12-19T16:05:58Z","event":"phase","phase":"review","status":"done","note":""}
+{"ts":"2026-12-19T16:06:00Z","event":"phase","phase":"e2e","status":"skipped","note":"no Playwright setup (playwright plugin deferred); SCRUM-4 flow covered by unit/route tests + compose smoke at step 8"}
