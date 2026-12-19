@@ -4,21 +4,21 @@ services:
       context: ./loan-webapp
       dockerfile: Dockerfile
     ports:
-      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:4000:4000"
     volumes:
       - ./data:/app/data
     environment:
-      - LENDING_WEBAPP_URL=https://lending-webapp:3001
+      - LENDING_WEBAPP_URL=https://lending-webapp:4001
 
   lending-webapp:
     build:
       context: .
       dockerfile: lending-webapp/Dockerfile
     ports:
-      - "127.0.0.1:3001:3001"
+      - "127.0.0.1:4001:4001"
     depends_on:
       - loan-webapp
     volumes:
       - ./data:/app/data
     environment:
-      - LOAN_WEBAPP_URL=https://loan-webapp:3000
+      - LOAN_WEBAPP_URL=https://loan-webapp:4000

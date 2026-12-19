@@ -54,12 +54,12 @@ describe("notifyApp", () => {
         const req = { on: vi.fn(), end: vi.fn() };
         vi.mocked(https.request).mockReturnValue(req as never);
 
-        notifyApp("https://localhost:3000/notify");
+        notifyApp("https://localhost:4000/notify");
 
         expect(https.request).toHaveBeenCalledWith(
             expect.objectContaining({
                 hostname: "localhost",
-                port: 3000,
+                port: 4000,
                 path: "/notify",
                 method: "POST",
                 rejectUnauthorized: false,
@@ -72,7 +72,7 @@ describe("notifyApp", () => {
         const req = { on: vi.fn(), end: vi.fn() };
         vi.mocked(https.request).mockReturnValue(req as never);
 
-        notifyApp("https://localhost:3000/notify");
+        notifyApp("https://localhost:4000/notify");
         const errorHandler = vi.mocked(req.on).mock.calls.find(([event]) => event === "error")?.[1];
 
         expect(() => errorHandler?.(new Error("boom"))).not.toThrow();

@@ -6,8 +6,8 @@ Monorepo containing two cooperating demo web apps for a loan product: borrowers 
 
 | App | URL | Purpose |
 |---|---|---|
-| [loan-webapp](loan-webapp/) | `https://localhost:3000` | Create and view loan requests |
-| [lending-webapp](lending-webapp/) | `https://localhost:3001` | Manage approvers; assign, approve, or reject loans |
+| [loan-webapp](loan-webapp/) | `https://localhost:4000` | Create and view loan requests |
+| [lending-webapp](lending-webapp/) | `https://localhost:4001` | Manage approvers; assign, approve, or reject loans |
 
 See each app's README ([loan-webapp](loan-webapp/README.md), [lending-webapp](lending-webapp/README.md)) for routes, data models, and internals.
 
@@ -16,7 +16,7 @@ See each app's README ([loan-webapp](loan-webapp/README.md), [lending-webapp](le
 ```
 ┌──────────────┐   POST /notify (webhook)   ┌──────────────────┐
 │  loan-webapp  │ ─────────────────────────► │  lending-webapp  │
-│    :3000      │ ◄───────────────────────── │      :3001       │
+│    :4000      │ ◄───────────────────────── │      :4001       │
 └──────┬───────┘                             └────────┬─────────┘
        │  SSE /events                                 │  SSE /events
        ▼                                              ▼
@@ -55,12 +55,12 @@ Install and start each app in its own terminal:
 # Terminal 1
 cd loan-webapp
 npm install
-npm run dev        # https://localhost:3000
+npm run dev        # https://localhost:4000
 
 # Terminal 2
 cd lending-webapp
 npm install
-npm run dev        # https://localhost:3001
+npm run dev        # https://localhost:4001
 ```
 
 Both apps use self-signed certificates, so accept the browser security warning on first visit.
@@ -77,8 +77,8 @@ The repo's `data/` folder is bind-mounted into both containers, so Docker and lo
 
 ### Demo flow
 
-1. Open `https://localhost:3000/loan` and create a loan → status `New`.
-2. Open `https://localhost:3001/lendor` and create an approver.
+1. Open `https://localhost:4000/loan` and create a loan → status `New`.
+2. Open `https://localhost:4001/lendor` and create an approver.
 3. Open the loan from the lending dashboard, assign the approver → status `Pending`.
 4. Approve or reject → status `Approved` / `Rejected`. The loan-webapp dashboard updates automatically via SSE.
 
@@ -90,8 +90,8 @@ E2E tests are handled by [se-harness](https://github.com/rbhattarai/se-harness) 
 
 ```
 demo-loan-app/
-├── loan-webapp/         # Borrower-facing app (port 3000)
-├── lending-webapp/      # Lender-facing app (port 3001)
+├── loan-webapp/         # Borrower-facing app (port 4000)
+├── lending-webapp/      # Lender-facing app (port 4001)
 ├── data/                # Shared JSON data store
 │   ├── loans.json
 │   └── loan-approvers.json

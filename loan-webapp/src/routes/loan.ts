@@ -20,13 +20,13 @@ router.post("/", (req: Request, res: Response) => {
         createdAt: new Date().toISOString(),
     };
     writeLoan(loan);
-    notifyApp(`${process.env.LENDING_WEBAPP_URL ?? "https://localhost:3001"}/notify`);
+    notifyApp(`${process.env.LENDING_WEBAPP_URL ?? "https://localhost:4001"}/notify`);
     res.redirect("/loan");
 });
 
 router.post("/:id/delete", (req: Request, res: Response) => {
     deleteLoan(String(req.params.id));
-    notifyApp(`${process.env.LENDING_WEBAPP_URL ?? "https://localhost:3001"}/notify`);
+    notifyApp(`${process.env.LENDING_WEBAPP_URL ?? "https://localhost:4001"}/notify`);
     res.redirect("/loan");
 });
 

@@ -11,5 +11,5 @@ COPY lending-webapp/ ./lending-webapp/
 RUN cd lending-webapp && npm run build
 
 WORKDIR /app/lending-webapp
-EXPOSE 3001
+EXPOSE 4001
 CMD ["node", "dist/server.js"]

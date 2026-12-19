@@ -6,7 +6,7 @@ A sample loan approvals application used as a test target for the Playwright E2E
 
 Express/TypeScript app served over HTTPS with mutual TLS (mTLS). Manages loan approvers and processes loan approvals against the shared `loans.json` data store. Notifies the loan-webapp of status changes in real time via Webhook + SSE.
 
-- **URL:** `https://localhost:3001`
+- **URL:** `https://localhost:4001`
 - **Data store:** `data/loans.json` and `data/loan-approvers.json` at the repo root (shared with loan-webapp)
 
 ## Tech Stack
@@ -99,11 +99,11 @@ The sync is bidirectional — both apps expose the same `GET /events` (SSE) and 
 After any loan status change (assign approver, approve, reject), this app fires a `POST /notify` to the loan-webapp:
 
 ```
-POST https://localhost:3000/notify   (local dev)
-POST https://loan-webapp:3000/notify  (Docker)
+POST https://localhost:4000/notify   (local dev)
+POST https://loan-webapp:4000/notify  (Docker)
 ```
 
-The target URL is resolved from `LOAN_WEBAPP_URL` env var, defaulting to `https://localhost:3000`.
+The target URL is resolved from `LOAN_WEBAPP_URL` env var, defaulting to `https://localhost:4000`.
 
 In the other direction, when loan-webapp creates or deletes a loan, it calls this app's `POST /notify`, which broadcasts a `loan-updated` SSE event so this app's dashboards reload.
 

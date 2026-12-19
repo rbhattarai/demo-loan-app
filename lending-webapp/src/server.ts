@@ -4,7 +4,7 @@ import fs from "fs";
 
 import app from "./app";
 
-const PORT = 3001;
+const PORT = 4001;
 
 // Reuse loan-webapp certs (both apps live in the same repo)
 const certsDir = path.join(__dirname, "..", "..", "loan-webapp", "src", "certs");

@@ -29,15 +29,15 @@ router.post("/:id", (req: Request, res: Response) => {
         loan.approver = String(approver).trim();
         if (loan.status === "New") loan.status = "Pending";
         writeLoan(loan);
-        notifyApp(`${process.env.LOAN_WEBAPP_URL ?? "https://localhost:3000"}/notify`);
+        notifyApp(`${process.env.LOAN_WEBAPP_URL ?? "https://localhost:4000"}/notify`);
     } else if (action === "approve") {
         loan.status = "Approved";
         writeLoan(loan);
-        notifyApp(`${process.env.LOAN_WEBAPP_URL ?? "https://localhost:3000"}/notify`);
+        notifyApp(`${process.env.LOAN_WEBAPP_URL ?? "https://localhost:4000"}/notify`);
     } else if (action === "reject") {
         loan.status = "Rejected";
         writeLoan(loan);
-        notifyApp(`${process.env.LOAN_WEBAPP_URL ?? "https://localhost:3000"}/notify`);
+        notifyApp(`${process.env.LOAN_WEBAPP_URL ?? "https://localhost:4000"}/notify`);
     }
 
     res.redirect(`/loan/${loan.id}`);
