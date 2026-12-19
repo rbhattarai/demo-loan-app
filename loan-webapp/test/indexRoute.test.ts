@@ -45,6 +45,24 @@ describe("GET /index", () => {
         expect(res.text).toMatch(/350/); // total amount
     });
 
+    it("renders a Rejected loan with the danger badge", async () => {
+        vi.mocked(readLoans).mockReturnValue([
+            {
+                id: "LOAN-3",
+                applicantName: "C",
+                amount: 500,
+                status: "Rejected",
+                approver: "John",
+                createdAt: "2026-01-03T00:00:00.000Z",
+            },
+        ]);
+
+        const res = await request(app).get("/index");
+
+        expect(res.status).toBe(200);
+        expect(res.text).toMatch(/bg-danger[^>]*>\s*Rejected\s*</);
+    });
+
     it("renders an empty state when there are no loans", async () => {
         vi.mocked(readLoans).mockReturnValue([]);
 

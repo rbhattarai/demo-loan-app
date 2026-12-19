@@ -1,5 +1,44 @@
 {
+  "permissions": {
+    "deny": [
+      "Edit(.harness/approvals/**)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(gh pr create:*)",
+      "Bash(gh pr merge:*)",
+      "Bash(gh release create:*)",
+      "Bash(gh workflow run:*)",
+      "Bash(docker push:*)",
+      "Bash(npm publish:*)",
+      "Bash(pnpm publish:*)",
+      "Bash(yarn publish:*)",
+      "Bash(cargo publish:*)",
+      "Bash(npm run deploy:*)",
+      "Bash(npm run release:*)",
+      "Bash(terraform apply:*)",
+      "Bash(terraform destroy:*)",
+      "Bash(tofu apply:*)",
+      "Bash(pulumi up:*)",
+      "Bash(kubectl apply:*)",
+      "Bash(kubectl delete:*)",
+      "Bash(helm upgrade:*)",
+      "Bash(helm install:*)",
+      "Bash(vercel deploy:*)",
+      "Bash(netlify deploy:*)",
+      "Bash(firebase deploy:*)",
+      "Bash(fly deploy:*)",
+      "Bash(flyctl deploy:*)",
+      "Bash(wrangler deploy:*)",
+      "mcp__github__create_pull_request",
+      "mcp__github__merge_pull_request",
+      "mcp__github__push_files",
+      "mcp__github__create_or_update_file"
+    ]
+  },
   "enabledPlugins": {
-    "se-harness@se-harness": true
+    "code-review@claude-plugins-official": true,
+    "commit-commands@claude-plugins-official": true,
+    "context7@claude-plugins-official": true
   }
 }

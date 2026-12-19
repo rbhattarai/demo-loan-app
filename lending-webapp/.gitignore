@@ -1,0 +1,9 @@
+
+# se-harness
+.env.harness
+.harness/memory/structural/
+.temp/
+.worktrees/
+.harness/logs/
+.harness/runs/ACTIVE
+.harness/state/

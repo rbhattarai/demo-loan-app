@@ -1,0 +1,20 @@
+{"ts":"2026-12-19T15:47:58Z","event":"start","goal":"LoanStatus to include Rejected","by":"Rohan Bhattarai"}
+{"ts":"2026-12-19T15:48:17Z","event":"phase","phase":"preflight","status":"started","note":""}
+{"ts":"2026-12-19T15:51:58Z","event":"phase","phase":"preflight","status":"done","note":""}
+{"ts":"2026-12-19T15:52:00Z","event":"phase","phase":"grill","status":"started","note":""}
+{"ts":"2026-12-19T15:52:02Z","event":"phase","phase":"grill","status":"done","note":""}
+{"ts":"2026-12-19T15:52:04Z","event":"phase","phase":"deep-dive","status":"started","note":""}
+{"ts":"2026-12-19T15:52:07Z","event":"phase","phase":"deep-dive","status":"done","note":""}
+{"ts":"2026-12-19T15:52:09Z","event":"phase","phase":"triage","status":"started","note":""}
+{"ts":"2026-12-19T15:52:11Z","event":"phase","phase":"triage","status":"done","note":""}
+{"ts":"2026-12-19T15:52:13Z","event":"phase","phase":"refine","status":"started","note":""}
+{"ts":"2026-12-19T15:53:07Z","event":"bind","req":"REQ-001"}
+{"ts":"2026-12-19T16:01:12Z","event":"gate","gate":"gate1","status":"passed","by":"Rohan Bhattarai"}
+{"ts":"2026-12-19T16:04:52Z","event":"phase","phase":"story","status":"done","note":""}
+{"ts":"2026-12-19T16:04:54Z","event":"phase","phase":"implement","status":"started","note":""}
+{"ts":"2026-12-19T16:05:53Z","event":"phase","phase":"implement","status":"done","note":""}
+{"ts":"2026-12-19T16:05:55Z","event":"phase","phase":"review","status":"started","note":""}
+{"ts":"2026-12-19T16:05:58Z","event":"phase","phase":"review","status":"done","note":""}
+{"ts":"2026-12-19T16:06:00Z","event":"phase","phase":"e2e","status":"skipped","note":"no Playwright setup (playwright plugin deferred); SCRUM-4 flow covered by unit/route tests + compose smoke at step 8"}
+{"ts":"2026-12-19T16:11:28Z","event":"phase","phase":"pr","status":"started","note":""}
+{"ts":"2026-12-19T16:14:38Z","event":"gate","gate":"gate2","status":"passed","by":"Rohan Bhattarai"}

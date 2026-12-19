@@ -1,0 +1,12 @@
+# >>> se-harness (managed by /harness-mem-graphify; edit outside this block)
+.harness/
+tools/harness/
+evals/
+.claude/
+.github/hooks/
+.worktrees/
+graphify-out/
+AGENTS.md
+CLAUDE.md
+*.seaa.*
+# <<< se-harness
