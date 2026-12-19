@@ -1,0 +1,12 @@
+{"ts":"2026-12-19T15:47:58Z","event":"start","goal":"LoanStatus to include Rejected","by":"Rohan Bhattarai"}
+{"ts":"2026-12-19T15:48:17Z","event":"phase","phase":"preflight","status":"started","note":""}
+{"ts":"2026-12-19T15:51:58Z","event":"phase","phase":"preflight","status":"done","note":""}
+{"ts":"2026-12-19T15:52:00Z","event":"phase","phase":"grill","status":"started","note":""}
+{"ts":"2026-12-19T15:52:02Z","event":"phase","phase":"grill","status":"done","note":""}
+{"ts":"2026-12-19T15:52:04Z","event":"phase","phase":"deep-dive","status":"started","note":""}
+{"ts":"2026-12-19T15:52:07Z","event":"phase","phase":"deep-dive","status":"done","note":""}
+{"ts":"2026-12-19T15:52:09Z","event":"phase","phase":"triage","status":"started","note":""}
+{"ts":"2026-12-19T15:52:11Z","event":"phase","phase":"triage","status":"done","note":""}
+{"ts":"2026-12-19T15:52:13Z","event":"phase","phase":"refine","status":"started","note":""}
+{"ts":"2026-12-19T15:53:07Z","event":"bind","req":"REQ-001"}
+{"ts":"2026-12-19T16:01:12Z","event":"gate","gate":"gate1","status":"passed","by":"Rohan Bhattarai"}

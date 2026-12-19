@@ -1,0 +1,18 @@
+---
+req: REQ-001
+created: 2026-12-19
+updated: 2026-12-19
+integration: pending   # pending | passed | failed — see Integration notes for detail
+---
+
+# Workspace plan — REQ-001
+
+One row per impacted component (from the REQ's impact map). Neither row depends on the other:
+the type is duplicated in each unit, not shared.
+
+- component: loan-webapp | status: pending | owner: implementer-backend | outcome: LoanStatus includes "Rejected"; AC1, AC4, AC5 tests green | depends_on: - | evidence: loan-webapp/src/data/loanStore.ts:6
+- component: lending-webapp | status: pending | owner: implementer-backend | outcome: Loan.status typed with the same 4-value LoanStatus; AC2 green | depends_on: - | evidence: lending-webapp/src/data/approverStore.ts:18
+
+## Integration notes
+- No contract or data-shape change: the JSON on disk is unchanged. The integration check is both
+  units' tsc and test suites, plus docker compose bringing up both apps and showing a Rejected loan on both dashboards.
