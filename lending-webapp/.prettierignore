@@ -1,2 +1,13 @@
 dist/
 node_modules/
+
+# >>> se-harness (managed by /harness-bootstrap; edit outside this block)
+.harness/
+tools/harness/
+.claude/
+evals/
+graphify-out/
+AGENTS.md
+CLAUDE.md
+*.seaa.*
+# <<< se-harness

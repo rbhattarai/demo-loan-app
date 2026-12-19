@@ -1,0 +1,145 @@
+# Transcript: How to Build a Loan Management System with Google Apps Script & Google Sheets  E43-1920x1080-avc1-mp4a.mp4
+# source: //ROHAN/NAS.DEMO-LOAN-APP/vids/How to Build a Loan Management System with Google Apps Script & Google Sheets  E43-1920x1080-avc1-mp4a.mp4
+# model: faster-whisper base (cpu, int8), lang=en, duration=827s, transcribed 2026-12-19
+# glossary prompt: Loan Management System, Google Apps Script, Google Sheets, loan-webapp, lending-webapp, loan approver, lendor, borrower, applicant, interest rate, EMI, repayment schedule, Jira SCRUM. Use proper punctuation and paragraph breaks.
+
+[00:00-00:05] Welcome back. In today's video, I am going to show you a complete Loan Management System that is
+[00:05-00:12] created by using the Google Sheet as a database and Google Web Apps Script. Okay, so this system
+[00:12-00:16] you come with the three roles, the admin, the manager and the user, and I will explain
+[00:16-00:22] you how each user role can use this system. So right now, I am logging as a admin, so you can see
+[00:22-00:27] this is the dashboard where we can take the overview of the system, this month collection,
+[00:27-00:32] overview amount, and you can see the two-day task and the pending approvals as well.
+[00:32-00:38] So let's discuss about first of all the Loan section. What is the Loan section? The Loan section
+[00:38-00:44] will help you to create a new application, the edit loan application, the delete loan application
+[00:44-00:50] as well. Okay, so admin and manager can able to create a new Loan application. I just simply click
+[00:50-00:57] on this new loan application. As of now, you can able to see here, this is a new customer
+[00:57-01:03] loan application. Okay, so when you create a new loan application and it is a new customer,
+[01:03-01:10] that means you need to fill all the information. But what if we use the already existing customer?
+[01:10-01:15] Okay, so this is our existing customer and we can simply select that particular customer
+[01:15-01:21] from the drop down and it's loading the details and you can see all the information is automatically
+[01:21-01:27] pop up. Okay, the thing is that how you can add the customer. There are two methods. First is very
+[01:27-01:33] simple. We can simply fill this form and submit this form that customer is automatically created
+[01:33-01:39] in our customer's management. Okay, so you can see here all the customers. But if you want to add
+[01:39-01:45] a customer only separately, you can simply click on this add customer and you can add customers
+[01:45-01:50] directly from here and later on, you can go to your loan application and click on this new loan
+[01:50-01:55] and select existing customer and choose which you have made right now. Okay, so let make it a new
+[01:55-02:00] customer. First of all, I just need a picture of the profile picture. Just simply click on this
+[02:00-02:06] open. Now it's uploading to our Google Drive. Okay, it is uploading to our Google Drive in the
+[02:06-02:13] real time. I understand on the other hand, I will add the applicant name demo. Okay, the image is
+[02:13-02:19] uploaded. So you can see here the image is being successfully updated here passport photo and now
+[02:19-02:25] we need to fill our demo data. And again, the status is unmarried or married always unmarried and the
+[02:25-02:30] mother name is also demo and that is your email id and click on the send or TP. So when I click on
+[02:30-02:37] the send or TP as of now, you can easily able to see here the or TP is being sanded out successfully
+[02:37-02:43] to our Google sheet and it is come to here. And if not, we will go to our channel. This is our email
+[02:43-02:48] verification. So I just simply copy this and paste it here and click on this verify. So when I
+[02:48-02:53] click on this verify, as of now, you can able to see here the email is verified successfully.
+[02:53-03:00] Now we need to enter a dummy phone number here. What is your gender and what is your date of birth?
+[03:00-03:05] Okay, and click on this next step. And this is your already the demo address. This is your
+[03:05-03:10] police station. This is your post office and this is your pin code and next. And that is your
+[03:10-03:14] document type. Let's take example. You want to upload this particular document for the
+[03:14-03:20] loan approved for the KYC documents verification and that is your document number. Okay. And this is
+[03:20-03:25] again, and this is again, okay. And that is your and later on, you can upload the files here. I just
+[03:25-03:31] simply click on this open and again, just simply open this and uploading to my Google sheet. So you
+[03:31-03:37] can see here the document one is updated successfully. And now the document two is uploaded successfully.
+[03:37-03:43] I just simply click on this next and this is a reference person. Let's take example. I will add
+[03:43-03:49] also this the demo and this is also and that is one demo also and this is demo and that is one
+[03:49-03:55] also the demo address. Okay. And click on this next. So here you can see this is a
+[03:55-04:00] loan details we need to fill here. What is the loan type? Fresh loan really new loan you want to
+[04:00-04:06] apply or top up loan already. We have a loan. We just want to top up add some more bonus. Okay.
+[04:06-04:11] It's a fresh loan. What is the loan amount? I want to take the 5,000. Okay. What is the 10 hour
+[04:11-04:16] months 12? What is the payment frequency weekly? What is that this this bus amount? Let's take
+[04:16-04:23] example 500 and what is the total payable amount? Let's take example 5000 and this is our application
+[04:23-04:29] date. Okay. So this is the thing. If I make it 50,000 and now it's a monthly and click on this
+[04:29-04:35] submit application, please enter a loan 10 year. Let's take example. I want to add 12 month. So you
+[04:35-04:42] can able to see here monthly EMI is this weekly EMI is this a loan ID or two. Okay. If I make it
+[04:42-04:46] weekly, I can also make it weekly and click on this submit application. So when I click on this
+[04:46-04:52] submit application, as of now, you can able to see here new customer 41 is created. Okay. When
+[04:52-04:57] we go to our customers section, as of now, you can able to see here the customer is created out
+[04:57-05:03] successfully and here we have the document. And if I want to see the document, I can simply see the
+[05:03-05:09] document from here from the action column. And also in the larger column, we can also check the
+[05:09-05:14] larger of this particular customer. Right now there is no transaction for this particular customer
+[05:14-05:20] and no larger is available. But okay. So you can easily able to see here that is the customer
+[05:20-05:26] larger. Okay. So this is the thing we understand the loan and we understand the customers how this
+[05:26-05:32] will work. But here we will also see if we do the delete feature. Is it really working? I just
+[05:32-05:37] simply click on this delete and click on this delete. So we will check out is the delete function is
+[05:37-05:42] daily world. You can see the loan deleted successfully. Okay. We understand the loans and the
+[05:42-05:48] customer. We make the customer. We make the loan application. But now we need a person a user who
+[05:48-05:53] will collect the money for that. But we need to do. We just simply go to the group section.
+[05:53-05:58] In the group section, you can able to see here these are the groups. Okay. Let's take example. I will
+[05:58-06:04] add a group and the group name is Ramesh here manager and description and click on this add group.
+[06:04-06:09] So when I click on this add group as of now, you can able to see here the group is added successfully.
+[06:10-06:15] So what is the group? You can able to see in the collection EMI collection. We make a different
+[06:15-06:22] teams a group consider here a team group one means team one. Okay. So in the team one when I open
+[06:22-06:28] this. So you can easily able to see here a particular person is assigned to this field. Okay. So
+[06:28-06:34] what they can do collect the loan amount from these particular loan applicants. Okay. So you
+[06:34-06:40] can see this is a customer one and they will receive the EMI. So this is the EMI and you can easily
+[06:40-06:44] able to see here that is the amount to be paid. And this is the date and that is optional. You
+[06:44-06:49] want to add anything and just simply click on this record payment. So when you click on this record
+[06:49-06:54] payment as of now, you can easily able to see here the payment is recorded out successfully and
+[06:54-07:00] transaction added successfully. And now you can easily able to see here. Now we have the two
+[07:00-07:06] amount total payables we have paid but the remaining one is already also available. So when I click
+[07:06-07:12] on this calendar as of now, you can able to see here there are three installments. Two is paid
+[07:12-07:17] and the one is over you. And if I want to make the third one also, I just simply click on this
+[07:17-07:22] record payment. So when I click on this record payment as of now, you can able to see here the
+[07:22-07:29] payment is recording. And now we can easily able to see that the three out of three installments
+[07:29-07:34] is paid successfully and that is completed. And if they want to renew their loan, they can easily
+[07:34-07:40] them. And if they want to print anything, they can also print them like that easily. It's generating
+[07:40-07:45] the PDF. So you can generate the PDF of this particular receipt as well. So this is the payment
+[07:45-07:51] received. Okay. You understand them. Yes, you understand them. So what we learn, this is a different
+[07:51-07:55] team members. In team members, we assign a different person a different user. They can go to their
+[07:55-08:00] home, they can go to their places and collect the EMI and record them in the system. Okay. So now
+[08:00-08:07] how we can assign a loan that a particular loan will be collected by this team for that we need
+[08:07-08:13] to go to our loan section. And here we need to simply click on this edit. So when I click on this
+[08:13-08:18] edit as of now, you can able to see here the customer data loaded successfully. I just simply go
+[08:18-08:24] to this status section. And if I reject this particular loan, you can able to see it has the
+[08:24-08:29] rejection details in for come. And if I want to make it on hold, this is on hold requested
+[08:29-08:36] approach, I can easily able to do that. Okay. So right now, this is a repayment group. And this is
+[08:36-08:41] a group what I want to align them. Let's take example. I will make it the group 10 that will be
+[08:41-08:46] conduct payment from this particular customer and just simply click on this update loan. So when
+[08:46-08:52] I click on this update loan, now in my this particular group 10 team, that is the team which will
+[08:52-09:00] collect the loan amount from this particular user. Okay. Understand. Now this is a EMI calendar.
+[09:00-09:05] So what is the EMI calendar? Let's take example. This is a February 26 current month. I just
+[09:05-09:11] simply click on this on the one day. On the one day, there are two EMI's for the loan application
+[09:11-09:17] 12 or the loan application 26. The loan application 26 customer 18 is paid successfully, but this is
+[09:17-09:23] not paid green means paid red means not paid. Okay. So you can see these are our these are our
+[09:23-09:29] upcoming launch and you can see like that. Okay. Understand. Now we will go to our overdue section.
+[09:29-09:38] In the overdue section, we can easily visualize them. What are our overdue payment records?
+[09:38-09:44] We can see our upcoming payment overdue payment records here. So you can see these are our
+[09:44-09:52] overdues from the last 96 days. But what if I can do I can apply the fine as well. So this is a
+[09:52-09:59] apply fees and you can see apply late fees of 447 for this loan application will be applied. I just
+[09:59-10:04] simply click on this apply fee. So when I click on this apply fee, now you can easily able to see
+[10:04-10:12] here the late fee 447 is automatically added in this particular total due. Let me make it. You can
+[10:12-10:17] see this is late fee and I will add one more time. I just simply click on this apply fee. So when
+[10:17-10:24] I click on this apply fee, as of now, you can easily able to see here in your front. This is the
+[10:24-10:32] apply fee is applied successfully one time. Okay. So one day, you can apply the app a late payment
+[10:32-10:40] fee one time. Okay. And what if you want to change the apply fee ratio apply fee the percentage
+[10:40-10:46] value. Okay. So you can see this is a late payment fee right now. It's 2% and if you want to make it
+[10:46-10:53] 30% and just simply click on this 30 and update the role and then again back to the overdue section.
+[10:53-10:59] So when you go to the overdue loans and now when you apply the fee and just simply click on this
+[10:59-11:06] here, you can see apply a late fee 4672. Okay. You understand them. Yes, you understand them.
+[11:06-11:13] Now this is a transaction sections. What is in the transaction sections. So you can see we have
+[11:14-11:21] make the 4447 a late fee to that particular customer and that is also a late fee we have applied
+[11:21-11:28] by the system. And if we want to add a manual transaction add a manual thing EMI payment or
+[11:28-11:35] daily saving we can also add them from here. Okay. So this is our payment details transaction.
+[11:35-11:41] So this is our report section where we can go and check out the records collection records,
+[11:41-11:47] the loan records and the performance of our system. So this is the thing. And this is our email
+[11:47-11:54] logs. What email is sent in we can easily able to see here. Okay. So this is our user's management
+[11:54-11:59] as of now you can see the user management is basic thing in every system and that is our roles
+[11:59-12:06] where we can define the roles the renewal discounts your 0.5% insurance fee 1% and minimum loan
+[12:06-12:11] amount this maximum loan amount this and early and everything you can and you can also add the
+[12:11-12:17] role as well. Okay. So this is our setting. So you can also customize this is our basic setting
+[12:17-12:23] I already in our all videos I will discuss and that is our AI assistant that you can chat them
+[12:23-12:29] like a home and how many over duo loans we have they will analyze the data from our Google
+[12:29-12:34] sheet and they will give you the information. So like now you can able to see here to determine
+[12:34-12:40] the number of over duo lanes I need calculate which most you can see that is the over duo
+[12:40-12:46] loans and you can also clear the chat as well. Okay. So now let's talk about what are the features
+[12:46-12:51] in this web application. We have discovered the customer management we have covered
+[12:51-12:57] loan management EMI tracking group collections over duo management payment calendar email notifications
+[12:57-13:04] daily savings, loan renewable reports and analytics activity logs dark mode. Okay. So this is our dark
+[13:04-13:10] mode we can easily enable or disable them. So all the features is covered and now this is our key
+[13:10-13:18] matrices. What admin can do what manager can do what user can do user can only receive the payments
+[13:18-13:26] what application is assigned to them manager what can do add edit customers delete customers and
+[13:26-13:32] you can approve reject loans collect EMI manage groups view transactions and then view reports and
+[13:32-13:38] view email logs this is a manager can do. Okay. So this is how it will work and that is if you want
+[13:38-13:44] any custom project you can contact us. So be thank you very much please subscribe our channel
+[13:44-13:46] and press the bell icon. Take care.

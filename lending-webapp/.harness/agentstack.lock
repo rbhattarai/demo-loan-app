@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "se_harness": "1.6.0",
+  "initialized": "2026-12-19",
+  "updated": "2026-12-19",
+  "profile": {
+    "methodology": "se-harness",
+    "stack": [
+      "typescript",
+      "node-22",
+      "express",
+      "ejs",
+      "vitest",
+      "supertest"
+    ],
+    "cloud": "oci",
+    "topology": "mono-repo",
+    "memory": {
+      "structural_driver": "graphify"
+    }
+  },
+  "components": {
+    "code-review": {
+      "kind": "plugin",
+      "source": "claude-plugins-official",
+      "version": "1.0.1",
+      "method": "claude plugin enable --scope project (repo root .claude/settings.json)",
+      "status": "installed",
+      "date": "2026-12-19"
+    },
+    "commit-commands": {
+      "kind": "plugin",
+      "source": "claude-plugins-official",
+      "version": "1.0.1",
+      "method": "claude plugin enable --scope project (repo root)",
+      "status": "installed",
+      "date": "2026-12-19"
+    },
+    "context7": {
+      "kind": "plugin",
+      "source": "claude-plugins-official",
+      "version": "c9308d8f85c0",
+      "method": "claude plugin enable --scope project (repo root)",
+      "status": "installed",
+      "date": "2026-12-19"
+    },
+    "playwright": {
+      "kind": "plugin",
+      "source": "claude-plugins-official",
+      "status": "deferred",
+      "date": "2026-12-19",
+      "note": "installed but disabled; not in the recommended set - enable with: claude plugin enable playwright@claude-plugins-official --scope project"
+    },
+    "atlassian": {
+      "kind": "plugin",
+      "source": "claude-plugins-official",
+      "status": "deferred",
+      "date": "2026-12-19",
+      "note": "installed but disabled; needed for Jira SCRUM stories (/harness-goal step 4) and /harness-mem-wiki"
+    },
+    "github": {
+      "kind": "plugin",
+      "source": "claude-plugins-official",
+      "status": "deferred",
+      "date": "2026-12-19",
+      "note": "installed but disabled; needs GITHUB_PERSONAL_ACCESS_TOKEN in the shell Claude Code starts from"
+    },
+    "langfuse-observability@langfuse-observability": {
+      "kind": "plugin",
+      "source": "langfuse/Claude-Observability-Plugin",
+      "version": "1.2.2",
+      "method": "pre-existing (user + project scope)",
+      "status": "installed",
+      "date": "2026-12-19",
+      "note": "host http://localhost:3000 (healthy); keys via /plugin configure, OS keychain"
+    },
+    "graphify": {
+      "kind": "cli",
+      "source": "Graphify-Labs/graphify (PyPI: graphifyy)",
+      "version": "0.9.130",
+      "method": "uv tool (pre-existing) + graphify install --project --platform claude",
+      "status": "installed",
+      "date": "2026-12-19",
+      "note": "video extra: installed (faster-whisper 1.2.1); update hook: git (repo-root post-commit); LLM labels off (GRAPHIFY_BACKEND=none); merged into ../graphify-out/graph.json"
+    },
+    "se-harness-evals": {
+      "kind": "native",
+      "source": "se-harness",
+      "method": "eval-run.sh scaffold",
+      "status": "installed",
+      "date": "2026-12-19",
+      "note": "runner + empty evals/; no AI feature yet"
+    },
+    "harness-check": {
+      "kind": "native",
+      "source": "se-harness",
+      "method": "eval-run.sh harness-check",
+      "status": "installed",
+      "date": "2026-12-19",
+      "last_pass": "2026-12-19",
+      "note": "9/9"
+    },
+    "langfuse-datasets": {
+      "kind": "eval-adapter",
+      "source": "registry evals.adapters.langfuse-datasets",
+      "status": "deferred",
+      "date": "2026-12-19",
+      "note": "chosen at init; wired with the first AI feature"
+    },
+    "shell-lint": {
+      "kind": "cli",
+      "source": "shellcheck",
+      "version": "0.12.0",
+      "method": "already on PATH; tools/harness/lint-shell.sh vendored",
+      "status": "installed",
+      "date": "2026-12-19"
+    }
+  },
+  "bootstrap": [
+    {
+      "date": "2026-12-19",
+      "summary": "recommended set: core plugins enabled, evals scaffold + harness-check, shell lint, graphify index+merge+git hook; observability langfuse"
+    }
+  ],
+  "conventions": [
+    {
+      "date": "2026-12-19",
+      "areas": [
+        "express-ts",
+        "testing-vitest",
+        "views-ejs",
+        "devops-config",
+        "design-principles"
+      ],
+      "status": "confirmed",
+      "scope": "workspace"
+    }
+  ],
+  "scans": [
+    {
+      "date": "2026-12-19",
+      "summary": "workspace-root scan: +supertest, +runtime node-22; 7 inferred conventions recorded (shared.org); notify relationships now two-sided evidence; LoanStatus drift (Rejected) left undecided"
+    }
+  ]
+}

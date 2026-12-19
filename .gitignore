@@ -141,3 +141,12 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# se-harness
+.env.harness
+.harness/memory/structural/
+.temp/
+.worktrees/
+.harness/logs/
+.harness/runs/ACTIVE
+.harness/state/

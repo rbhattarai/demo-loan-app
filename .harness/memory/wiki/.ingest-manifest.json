@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "jira": {
+    "SCRUM": {
+      "last_synced": "2026-12-19",
+      "method": "rest-api-v3",
+      "issues": {
+        "SCRUM-1": {
+          "updated": "2026-11-11",
+          "page": "loan-lifecycle-and-workflows.md"
+        },
+        "SCRUM-2": {
+          "updated": "2026-11-11",
+          "page": "loan-lifecycle-and-workflows.md"
+        },
+        "SCRUM-3": {
+          "updated": "2026-11-11",
+          "page": "loan-lifecycle-and-workflows.md"
+        },
+        "SCRUM-4": {
+          "updated": "2026-11-13",
+          "page": "loan-lifecycle-and-workflows.md"
+        },
+        "SCRUM-5": {
+          "updated": "2026-11-11",
+          "page": "loan-lifecycle-and-workflows.md"
+        },
+        "SCRUM-6": {
+          "updated": "2026-11-11",
+          "page": "loan-lifecycle-and-workflows.md"
+        },
+        "SCRUM-27": {
+          "updated": "2026-12-18",
+          "page": "loan-lifecycle-and-workflows.md"
+        }
+      }
+    }
+  },
+  "confluence": {},
+  "sharepoint": {},
+  "docs": {
+    "//ROHAN/NAS.DEMO-LOAN-APP/docs/HowToBuildLoanApp.pdf": {
+      "mtime": 1797533282,
+      "size": 7076690,
+      "extractor": "doc-extract --images (pdftoppm, poppler 26.09.0)",
+      "status": "partial",
+      "pages_read": "1-20 of 35",
+      "page": "loan-lending-app-industry-guide.md",
+      "synced": "2026-12-19"
+    },
+    "//ROHAN/NAS.DEMO-LOAN-APP/docs/se-harness-install-configure-step-by-step.docx": {
+      "mtime": 1797633858,
+      "size": 23541206,
+      "extractor": "markitdown",
+      "status": "skipped-by-user",
+      "synced": "2026-12-19"
+    }
+  },
+  "video": {
+    "//ROHAN/NAS.DEMO-LOAN-APP/vids/How to Build a Loan Management System with Google Apps Script & Google Sheets  E43-1920x1080-avc1-mp4a.mp4": {
+      "mtime": 1797535508,
+      "size": 53051606,
+      "transcriber": "faster-whisper base cpu/int8 (graphify video extra)",
+      "transcript": ".harness/memory/wiki/transcripts/loan-management-system-google-apps-script-E43.txt",
+      "page": "reference-gas-loan-management-system.md",
+      "synced": "2026-12-19"
+    }
+  },
+  "formats": {
+    "pdf": {
+      "decision": "installed",
+      "extractor": "markitdown + pdftoppm for image-only",
+      "decided": "2026-12-19"
+    },
+    "docx": {
+      "decision": "installed",
+      "extractor": "markitdown",
+      "decided": "2026-12-19"
+    }
+  },
+  "transcripts": {
+    "handling": "committed",
+    "decided": "2026-12-19"
+  }
+}

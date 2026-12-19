@@ -1,0 +1,54 @@
+{
+ "checked_at": "2026-12-19T10:10:57",
+ "versions": {
+  "git_sha": "97ac64ef4fa1",
+  "dirty": true
+ },
+ "results": [
+  {
+   "check": "gate: push with only a draft requirement is blocked",
+   "ok": true,
+   "detail": "exit 2"
+  },
+  {
+   "check": "gate: PR creation without approval is blocked",
+   "ok": true,
+   "detail": "exit 2"
+  },
+  {
+   "check": "gate: harmless commands are allowed",
+   "ok": true,
+   "detail": "exit 0"
+  },
+  {
+   "check": "approval: the agent can't run approve-requirement.sh",
+   "ok": true,
+   "detail": "exit 2"
+  },
+  {
+   "check": "approval: the agent can't write approval records",
+   "ok": true,
+   "detail": "exit 2"
+  },
+  {
+   "check": "approval: the agent can't approve an eval rubric",
+   "ok": true,
+   "detail": "exit 2"
+  },
+  {
+   "check": "approval: the agent can't flip a REQ to approved",
+   "ok": true,
+   "detail": "exit 2"
+  },
+  {
+   "check": "hooks: the harness is enabled for this project (Claude plugin or Copilot hooks)",
+   "ok": true,
+   "detail": "se-harness isn't enabled in .claude/settings.json here, in a parent up to the repo root, or in your user settings, and there are no Copilot hooks - gates won't fire"
+  },
+  {
+   "check": "AGENTS.md carries the generated harness block",
+   "ok": true,
+   "detail": "missing - /harness-sync re-renders it"
+  }
+ ]
+}
