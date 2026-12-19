@@ -3,7 +3,7 @@ import path from "path";
 
 const DATA_FILE = path.join(__dirname, "../../../data/loans.json");
 
-export type LoanStatus = "New" | "Pending" | "Approved";
+export type LoanStatus = "New" | "Pending" | "Approved" | "Rejected";
 
 export interface Loan {
     id: string;

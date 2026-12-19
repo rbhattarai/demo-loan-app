@@ -11,11 +11,13 @@ export interface Approver {
     createdAt: string;
 }
 
+export type LoanStatus = "New" | "Pending" | "Approved" | "Rejected";
+
 export interface Loan {
     id: string;
     applicantName: string;
     amount: number;
-    status: string;
+    status: LoanStatus;
     approver: string;
     createdAt: string;
 }

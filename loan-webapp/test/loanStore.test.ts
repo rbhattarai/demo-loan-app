@@ -68,6 +68,15 @@ describe("loanStore", () => {
 
             expect(readLoans()).toEqual([loan({ status: "Approved", approver: "John" })]);
         });
+
+        it("preserves a Rejected status", () => {
+            vi.mocked(fs.existsSync).mockReturnValue(true);
+            vi.mocked(fs.readFileSync).mockReturnValue(
+                JSON.stringify([loan({ status: "Rejected", approver: "John" })]),
+            );
+
+            expect(readLoans()).toEqual([loan({ status: "Rejected", approver: "John" })]);
+        });
     });
 
     describe("writeLoan", () => {
